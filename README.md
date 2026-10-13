@@ -9,7 +9,6 @@
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?style=for-the-badge&logo=python&logoColor=white)](https://python.org)
 [![FastAPI](https://img.shields.io/badge/FastAPI-0.110-009688?style=for-the-badge&logo=fastapi)](https://fastapi.tiangolo.com)
 [![React](https://img.shields.io/badge/React-18-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://react.dev)
-[![License](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 [Features](#-features) · [Architecture](#-architecture) · [Quick Start](#-quick-start) · [API Docs](#-api-endpoints) · [Screenshots](#-dashboard)
 
@@ -57,18 +56,18 @@ PHANTØM is a full-stack threat intelligence platform built for Security Operati
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
-│                  FRONTEND  (React 18 + Tailwind CSS)              │
-│  Overview │ IOC Analyzer │ File Scanner │ Bulk Scan │ Attack Map  │
+│                  FRONTEND  (React 18 + Tailwind CSS)             │
+│  Overview │ IOC Analyzer │ File Scanner │ Bulk Scan │ Attack Map │
 └─────────────────────────┬────────────────────────────────────────┘
                           │  REST API + WebSocket
 ┌─────────────────────────▼────────────────────────────────────────┐
-│                  BACKEND  (FastAPI + Python 3.11)                 │
-│                                                                    │
-│  ┌─────────────┐   ┌──────────────┐   ┌───────────────────────┐ │
-│  │  API Layer  │   │  NLP Engine  │   │   Groq AI Summarizer  │ │
-│  │  asyncio    │   │  SecBERT NER │   │   Llama3-70B          │ │
-│  └──────┬──────┘   └──────┬───────┘   └───────────┬───────────┘ │
-└─────────│────────────────│───────────────────────│──────────────┘
+│                  BACKEND  (FastAPI + Python 3.11)                │
+│                                                                  │
+│  ┌─────────────┐   ┌──────────────┐   ┌───────────────────────┐  │
+│  │  API Layer  │   │  NLP Engine  │   │   Groq AI Summarizer  │  │
+│  │  asyncio    │   │  SecBERT NER │   │   Llama3-70B          │  │
+│  └──────┬──────┘   └──────┬───────┘   └───────────┬───────────┘  │
+└─────────│────────────────│───────────────────────│───────────────┘
           │                │                       │
    4 Sources            Score 0-100           PostgreSQL
    concurrently         MITRE Map             + Redis
@@ -316,19 +315,13 @@ Most threat intelligence tools require expensive subscriptions or complex enterp
 
 ## 👨‍💻 Author
 
-**Korapothula Hrushikesh Vardhan**
-Cybersecurity Engineer · IIT Kharagpur · CEH v12 Certified
+**Hrushikesh**
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/hrushikesh-vardhan-975a5b29a)
 [![GitHub](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github)](https://github.com/hrushikeshv7)
 
 ---
 
-## 📜 License
-
-MIT License — see [LICENSE](LICENSE) for details.
-
----
 
 <div align="center">
 
