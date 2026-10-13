@@ -24,7 +24,7 @@ PHANTØM is a full-stack threat intelligence platform built for Security Operati
 ---
 <img width="1920" height="1080" alt="Screenshot_2026-04-01_22_34_30" src="https://github.com/user-attachments/assets/d59d8142-0770-430b-a5a0-41ff02d330c0" />
 
-## ✨ Features
+## Features
 
 ### Core Intelligence
 - **Multi-Source Aggregation** — Concurrent async fetching from VirusTotal, Shodan, AbuseIPDB, AlienVault OTX (4x faster than sequential)
@@ -34,25 +34,25 @@ PHANTØM is a full-stack threat intelligence platform built for Security Operati
 - **AI Analyst Briefings** — Groq Llama3-70B generates 3-sentence SOC-grade summaries per IOC, referencing actual extracted entities
 
 ### Dashboard Panels
-- 📡 **Live Threat Feed** — Real-time OTX global threat pulses with click-to-expand details
-- 🔍 **IOC Analyzer** — Submit any IP/domain/hash for instant multi-source analysis
-- 🌍 **Attack Origin Map** — Leaflet.js geo-map of all analyzed threat origins
-- 🏆 **Top Threats Leaderboard** — Live-ranked threats with WebSocket updates
-- 📊 **Score History Chart** — Recharts bar chart of last 20 analyses
-- 🛡️ **File Malware Analyzer** — Static pattern detection + AI deep analysis on uploaded files
-- 📋 **File Analysis History** — Searchable history of all analyzed files with AI verdicts
-- 📦 **Bulk IOC Scanner** — Upload .txt → scan 50 IPs concurrently with CSV export
+-  **Live Threat Feed** — Real-time OTX global threat pulses with click-to-expand details
+-  **IOC Analyzer** — Submit any IP/domain/hash for instant multi-source analysis
+-  **Attack Origin Map** — Leaflet.js geo-map of all analyzed threat origins
+-  **Top Threats Leaderboard** — Live-ranked threats with WebSocket updates
+-  **Score History Chart** — Recharts bar chart of last 20 analyses
+-  **File Malware Analyzer** — Static pattern detection + AI deep analysis on uploaded files
+-  **File Analysis History** — Searchable history of all analyzed files with AI verdicts
+-  **Bulk IOC Scanner** — Upload .txt → scan 50 IPs concurrently with CSV export
 
 ### Operations
-- 📄 **PDF Report Generator** — Professional SOC-grade PDF per analyzed IOC (ReportLab)
-- 🔔 **Real-Time Alerting** — Slack + email auto-notifications on CRITICAL detections
-- ⚡ **WebSocket Live Updates** — Dashboard updates instantly without page refresh
-- 📱 **Mobile Responsive** — Bottom-nav mobile layout for on-call SOC access
-- 🗄️ **Persistent Storage** — PostgreSQL for history + Redis for API response caching
+-  **PDF Report Generator** — Professional SOC-grade PDF per analyzed IOC (ReportLab)
+-  **Real-Time Alerting** — Slack + email auto-notifications on CRITICAL detections
+-  **WebSocket Live Updates** — Dashboard updates instantly without page refresh
+-  **Mobile Responsive** — Bottom-nav mobile layout for on-call SOC access
+-  **Persistent Storage** — PostgreSQL for history + Redis for API response caching
 
 ---
 
-## 🏗️ Architecture
+##  Architecture
 
 ```
 ┌──────────────────────────────────────────────────────────────────┐
@@ -105,7 +105,7 @@ Raw threat text from OTX + API responses
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer | Technology | Purpose |
 |---|---|---|
@@ -125,7 +125,7 @@ Raw threat text from OTX + API responses
 
 ---
 
-## 📁 Project Structure
+##  Project Structure
 
 ```
 PHANTOM/
@@ -175,7 +175,7 @@ PHANTOM/
 
 ---
 
-## 🚀 Quick Start
+##  Quick Start
 
 ### Prerequisites
 ```
@@ -232,7 +232,7 @@ docker-compose up --build
 
 ---
 
-## 🔑 Environment Variables
+##  Environment Variables
 
 ```env
 # Threat Intelligence (all free tiers)
@@ -257,7 +257,7 @@ APP_PORT=8000
 
 ---
 
-## 📡 API Reference
+##  API Reference
 
 | Method | Endpoint | Description |
 |---|---|---|
@@ -274,7 +274,7 @@ APP_PORT=8000
 
 ---
 
-## 🌐 Data Sources
+## Data Sources
 
 | Source | What it provides | Free Limit |
 |---|---|---|
@@ -285,7 +285,7 @@ APP_PORT=8000
 
 ---
 
-## ✅ Build Phases
+## Build Phases
 
 | Phase | Description | Status |
 |---|---|---|
@@ -301,7 +301,7 @@ APP_PORT=8000
 
 ---
 
-## 🏆 Why PHANTØM?
+## WHY PHANTØM?
 
 Most threat intelligence tools require expensive subscriptions or complex enterprise setups. PHANTØM demonstrates that a single engineer can build a production-grade SOC platform from scratch using free APIs, open-source models, and modern web tooling.
 
